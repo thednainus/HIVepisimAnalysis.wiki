@@ -30,9 +30,9 @@ To run the pipeline to analyze deep-sequencing data, we used the programs below:
 
 [VirusTreeSimulator](https://github.com/PangeaHIV/VirusTreeSimulator): We used this program to convert a transmission matrix with information of who transmitted to whom into a phylogenetic tree. For more information see [Ratmann et al. 2016](https://academic.oup.com/mbe/article/34/1/185/2670195).
 
-[Seq-Gen](http://tree.bio.ed.ac.uk/software/seqgen/) version 1.3.4: This program simulates a sequence alignment based on a phylogenetic tree.
+[Seq-Gen](http://tree.bio.ed.ac.uk/software/seqgen/) version 1.3.4: This program simulates a sequence alignment based on a phylogenetic tree. For more details see [Rambaut and Grass, 1997](https://academic.oup.com/bioinformatics/article/13/3/235/423110).
 
-[ART Illumina](https://www.niehs.nih.gov/research/resources/software/biostatistics/art/index.cfm) version 2.5.8: This program simulates Illumina reads based on a sequence fasta file.
+[ART Illumina](https://www.niehs.nih.gov/research/resources/software/biostatistics/art/index.cfm) version 2.5.8: This program simulates Illumina reads based on a sequence fasta file. For more details see [Huang et al. 2011](https://academic.oup.com/bioinformatics/article/28/4/593/213322?login=false).
 
 [SHIVER](https://github.com/ChrisHIV/shiver): This program maps Illumina reads to reference genomic sequence. For more details see [Wymant et al. 2018](https://academic.oup.com/ve/article/4/1/vey007/4999822?login=false).
 
