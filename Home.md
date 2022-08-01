@@ -17,3 +17,14 @@ I simulated transmission networks using the R package [HIVepisim](https://github
   - [Step 8: Run phyloscanner part 2]()
 
 
+**VERSION OF PROGRAMS**
+
+To run the pipeline to analyze deep-sequencing data, we used the programs below:
+
+[R](https://www.r-project.org/) version 4.2.0: We used R in all our simulations and plots.
+
+[VirusTreeSimulator](https://github.com/PangeaHIV/VirusTreeSimulator): We used this program to convert a transmission matrix with information of who transmitted to whom into a phylogenetic tree. For more information see [Ratmann et al. 2016](https://academic.oup.com/mbe/article/34/1/185/2670195).
+
+[Seq-Gen](http://tree.bio.ed.ac.uk/software/seqgen/) version 1.3.4: This program simulates a sequence alignment based on a phylogenetic tree.
+
+
