@@ -38,8 +38,21 @@ We used a reference genome for subtype B [GenBank accession number K03455](https
 
 Use script [5.Prepare_for_phyloscanner_v2.R](https://github.com/thednainus/HIVepisimAnalysis/blob/main/Analyses/deep_sequencing/5.Prepare_for_phyloscanner_v2.R).
 
-This is a script to prepare a file to run [phyloscanner](https://github.com/BDI-pathogens/phyloscanner). Phyloscanner requires a csv file conaining the names of the bam, fasta and ID name. See phyloscanner manual for more details. 
+This is a script to prepare a file to run [phyloscanner](https://github.com/BDI-pathogens/phyloscanner). Phyloscanner requires a csv file containing the names of the bam file, fasta file and ID name. See phyloscanner manual for more details. 
+
 
 ## **Step 6**
 
+Use script [6.Run_phyloscanner_read_alignments_v6_340window.R](https://github.com/thednainus/HIVepisimAnalysis/blob/main/Analyses/deep_sequencing/6.Run_phyloscanner_read_alignments_v6_340window.R).
+
+The first part of our phyloscanner analyses consistes in getting the mapped reads and split into sequence alignments by window size. In this part, we do not ask phyloscanner to also generate the phylogenetic trees. This step can potentially be computationally intensive. Because we analysed multiple replicates, we decided to estimate trees using the program [IQ-TREE](http://www.iqtree.org/) in a separate [step](https://github.com/thednainus/HIVepisimAnalysis/wiki/Deep-sequencing-analysis#step-7). 
+
+
 ## **Step 7**
+
+Use script [7.Estimate_trees_reads_IQTREE_v2.R](https://github.com/thednainus/HIVepisimAnalysis/blob/main/Analyses/deep_sequencing/7.Estimate_trees_reads_IQTREE_v2.R).
+
+
+## **Step 8**
+
+Use script [8.Run_phyloscanner_part2_v4.R](https://github.com/thednainus/HIVepisimAnalysis/blob/main/Analyses/deep_sequencing/8.Run_phyloscanner_part2_v4.R).
