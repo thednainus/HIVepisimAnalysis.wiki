@@ -34,3 +34,5 @@ To run the pipeline to analyze deep-sequencing data, we used the programs below:
 
 [ART Illumina](https://www.niehs.nih.gov/research/resources/software/biostatistics/art/index.cfm) version 2.5.8: This program simulates Illumina reads based on a sequence fasta file.
 
+[SHIVER](https://github.com/ChrisHIV/shiver): This program maps Illumina reads to reference genomic sequence. For more details see [Wymant et al. 2018](https://academic.oup.com/ve/article/4/1/vey007/4999822?login=false).
+
