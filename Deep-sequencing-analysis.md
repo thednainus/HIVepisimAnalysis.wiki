@@ -31,9 +31,14 @@ We used this script to simulate Illumina reads based on the sequence alignments 
 
 Use script [4.Map_reads_shiver_v3.R](https://github.com/thednainus/HIVepisimAnalysis/blob/main/Analyses/deep_sequencing/4.Map_reads_shiver_v3.R).
 
-We used this script to map Illumina reads to a reference HIV genomic sequence.
+We used this script to map Illumina reads to a reference HIV genomic sequence using the program [SHIVER](https://github.com/ChrisHIV/shiver).
+We used a reference genome for subtype B [GenBank accession number K03455](https://www.ncbi.nlm.nih.gov/nuccore/K03455) to save on computation time as this a simulated setting and the gain by using a de-novo reference sequence is minimum. 
 
 ## **Step 5**
+
+Use script [5.Prepare_for_phyloscanner_v2.R](https://github.com/thednainus/HIVepisimAnalysis/blob/main/Analyses/deep_sequencing/5.Prepare_for_phyloscanner_v2.R).
+
+This is a script to prepare a file to run [phyloscanner](https://github.com/BDI-pathogens/phyloscanner). Phyloscanner requires a csv file conaining the names of the bam, fasta and ID name. See phyloscanner manual for more details. 
 
 ## **Step 6**
 
