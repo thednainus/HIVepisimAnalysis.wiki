@@ -7,14 +7,14 @@ I simulated transmission networks using the R package [HIVepisim](https://github
   - [Step 1: Processing network data]()
 
 * [**Deep-sequencing**](https://github.com/thednainus/HIVepisimAnalysis/wiki/Deep-sequencing-analysis)
-  - [Step 1: Processing network data]()
-  - [Step 2: Simulate genetic sequence alignments]()
-  - [Step 3: Simulate Illumina reads]()
-  - [Step 4: Map Illumina reads]()
-  - [Step 5: Prepare data to run phyloscanner]()
-  - [Step 6: Run phyloscanner part 1]()
-  - [Step 7: Estimate phylogenetic trees]()
-  - [Step 8: Run phyloscanner part 2]()
+  - [Step 1: Processing network data](https://github.com/thednainus/HIVepisimAnalysis/wiki/Deep-sequencing-analysis#step-1)
+  - [Step 2: Simulate genetic sequence alignments](https://github.com/thednainus/HIVepisimAnalysis/wiki/Deep-sequencing-analysis#step-2)
+  - [Step 3: Simulate Illumina reads](https://github.com/thednainus/HIVepisimAnalysis/wiki/Deep-sequencing-analysis#step-3)
+  - [Step 4: Map Illumina reads](https://github.com/thednainus/HIVepisimAnalysis/wiki/Deep-sequencing-analysis#step-4)
+  - [Step 5: Prepare data to run phyloscanner](https://github.com/thednainus/HIVepisimAnalysis/wiki/Deep-sequencing-analysis#step-5)
+  - [Step 6: Run phyloscanner part 1](https://github.com/thednainus/HIVepisimAnalysis/wiki/Deep-sequencing-analysis#step-6)
+  - [Step 7: Estimate phylogenetic trees](https://github.com/thednainus/HIVepisimAnalysis/wiki/Deep-sequencing-analysis#step-7)
+  - [Step 8: Run phyloscanner part 2](https://github.com/thednainus/HIVepisimAnalysis/wiki/Deep-sequencing-analysis#step-8)
 
 
 ***
