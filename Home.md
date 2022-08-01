@@ -32,4 +32,5 @@ To run the pipeline to analyze deep-sequencing data, we used the programs below:
 
 [Seq-Gen](http://tree.bio.ed.ac.uk/software/seqgen/) version 1.3.4: This program simulates a sequence alignment based on a phylogenetic tree.
 
+[ART Illumina](https://www.niehs.nih.gov/research/resources/software/biostatistics/art/index.cfm) version 2.5.8: This program simulates Illumina reads based on a sequence fasta file.
 
