@@ -23,7 +23,7 @@ In this script, we used a infector probability (W) threshold of 0.8 to filter ou
 
 Use script [3.Simulate_Illumina_reads_v4.R](https://github.com/thednainus/HIVepisimAnalysis/blob/main/Analyses/deep_sequencing/3.Simulate_Illumina_reads_v4.R).
 
-We used this script to simulate Illumina reads based on the sequence alignments generated in Step 2.
+We used this script to simulate Illumina reads based on the sequence alignments generated in [Step 2](https://github.com/thednainus/HIVepisimAnalysis/wiki/Deep-sequencing-analysis#step-2).
 
 ## **Step 4**
 
