@@ -38,6 +38,6 @@ To run the pipeline to analyze deep-sequencing data, we used the programs below:
 
 [Phyloscanner](https://github.com/BDI-pathogens/phyloscanner): We used this program to estimate transmission pairs using deep-sequencing and phyloegentic trees. For more details see [Wymant et al. 2017](https://academic.oup.com/mbe/article/35/3/719/4653772?login=false).
 
-[IQ-TREE](iqtree.org) version 2.1.2. We used this program to estimate phylogenetic trees. For more details see[Minh et al. 2020](https://academic.oup.com/mbe/article/37/5/1530/5721363?login=false).
+[IQ-TREE](iqtree.org) version 2.1.2. We used this program to estimate phylogenetic trees. For more details see [Minh et al. 2020](https://academic.oup.com/mbe/article/37/5/1530/5721363?login=false).
 
 
