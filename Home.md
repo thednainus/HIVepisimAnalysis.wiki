@@ -4,7 +4,7 @@ I simulated transmission networks using the R package [HIVepisim](https://github
 
 
 * [**Consensus sequences**](https://github.com/thednainus/HIVepisimAnalysis/wiki/Consensus-sequences)
-  - [Step 1: Processing network data]()
+  - [Step 1: Processing network data](https://github.com/thednainus/HIVepisimAnalysis/wiki/Consensus-sequences#step-1)
 
 * [**Deep-sequencing**](https://github.com/thednainus/HIVepisimAnalysis/wiki/Deep-sequencing-analysis)
   - [Step 1: Processing network data](https://github.com/thednainus/HIVepisimAnalysis/wiki/Deep-sequencing-analysis#step-1)
