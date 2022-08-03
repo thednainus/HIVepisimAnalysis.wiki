@@ -24,13 +24,19 @@ I simulated transmission networks using the R package [HIVepisim](https://github
 
 **VERSION OF PROGRAMS**
 
-To run the pipeline to analyze deep-sequencing data, we used the programs below:
+We used [R](https://www.r-project.org/) version 4.2.0 in all our simulations and plots.
 
-[R](https://www.r-project.org/) version 4.2.0: We used R in all our simulations and plots.
+To run the pipeline to we used the following programs:
+
+**Consensus sequences or deep-sequencing analysis:**
 
 [VirusTreeSimulator](https://github.com/PangeaHIV/VirusTreeSimulator): We used this program to convert a transmission matrix with information of who transmitted to whom into a phylogenetic tree. For more information see [Ratmann et al. 2016](https://academic.oup.com/mbe/article/34/1/185/2670195).
 
 [Seq-Gen](http://tree.bio.ed.ac.uk/software/seqgen/) version 1.3.4: This program simulates a sequence alignment based on a phylogenetic tree. For more details see [Rambaut and Grass, 1997](https://academic.oup.com/bioinformatics/article/13/3/235/423110).
+
+[IQ-TREE](iqtree.org) version 2.1.2. We used this program to estimate phylogenetic trees. For more details see [Minh et al. 2020](https://academic.oup.com/mbe/article/37/5/1530/5721363?login=false).
+
+**Deep-sequencing analysis only:**
 
 [ART Illumina](https://www.niehs.nih.gov/research/resources/software/biostatistics/art/index.cfm) version 2.5.8: This program simulates Illumina reads based on a sequence fasta file. For more details see [Huang et al. 2011](https://academic.oup.com/bioinformatics/article/28/4/593/213322?login=false).
 
@@ -38,6 +44,6 @@ To run the pipeline to analyze deep-sequencing data, we used the programs below:
 
 [Phyloscanner](https://github.com/BDI-pathogens/phyloscanner): We used this program to estimate transmission pairs using deep-sequencing and phyloegentic trees. For more details see [Wymant et al. 2017](https://academic.oup.com/mbe/article/35/3/719/4653772?login=false).
 
-[IQ-TREE](iqtree.org) version 2.1.2. We used this program to estimate phylogenetic trees. For more details see [Minh et al. 2020](https://academic.oup.com/mbe/article/37/5/1530/5721363?login=false).
+
 
 
