@@ -59,4 +59,4 @@ In this step we used the program [IQ-TREE](https://iqtree.github.io/) to estimat
 ## **Step 8: Run phyloscanner part 2**
 
 Use script [8.Run_phyloscanner_part2.R](https://github.com/thednainus/HIVepisimAnalysis/blob/main/Analyses/deep_sequencing/8.Run_phyloscanner_part2_v4.R).
-This scripts runs the last part of phyloscanner analysis to identify transmission pairs.
+This script runs the last part of phyloscanner analysis to identify transmission pairs.
