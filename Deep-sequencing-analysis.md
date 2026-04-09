@@ -26,7 +26,7 @@ We used the program [Seq-Gen](http://tree.bio.ed.ac.uk/software/seqgen/) to simu
 
 Use script [3.Simulate_Illumina_reads.R](https://github.com/thednainus/HIVepisimAnalysis/blob/main/Analyses/deep_sequencing/3.Simulate_Illumina_reads_v4.R).
 
-We used this script to simulate Illumina reads based on sequence alignments generated in [Step 2](https://github.com/thednainus/HIVepisimAnalysis/wiki/Deep-sequencing-analysis#step-2). 
+We used this script to simulate Illumina reads based on sequence alignments generated in [Step 2](https://github.com/thednainus/HIVepisimAnalysis/wiki/Deep-sequencing-analysis#step-2-simulate-sequencing-alignments). 
 We simulated Illumina reads using the program [ART Illumina](https://www.niehs.nih.gov/research/resources/software/biostatistics/art/index.cfm).
 
 ## **Step 4: Mapping Illumina reads to reference sequence**
@@ -43,17 +43,17 @@ Use script [5.Prepare_for_phyloscanner.R](https://github.com/thednainus/HIVepisi
 This is a script to create a file names "BamsRefsAndIDs.csv" to run [phyloscanner](https://github.com/BDI-pathogens/phyloscanner). Phyloscanner requires a csv file containing the names of the bam file, fasta file and ID name. See phyloscanner manual for more details. 
 
 
-## **Step 6: Run phyloscanner**
+## **Step 6: Run phyloscanner part 1**
 
 Use script [6.Run_phyloscanner_read_alignments.R](https://github.com/thednainus/HIVepisimAnalysis/blob/main/Analyses/deep_sequencing/6.Run_phyloscanner_read_alignments_v7_340window.R).
 
-The first part of our phyloscanner analyses consistes in getting the mapped reads and split into sequence alignments by window size. In this part, we do not ask phyloscanner to generate phylogenetic trees. This step can potentially be computationally intensive. Because we analysed multiple replicates, we decided to estimate trees using the program [IQ-TREE](http://www.iqtree.org/) in a separate [step](https://github.com/thednainus/HIVepisimAnalysis/wiki/Deep-sequencing-analysis#step-7). 
+The first part of our phyloscanner analyses consistes in getting the mapped reads and split into sequence alignments by window size. In this part, we do not ask phyloscanner to generate phylogenetic trees. This step can potentially be computationally intensive. Because we analysed multiple replicates, we decided to estimate trees using the program [IQ-TREE](http://www.iqtree.org/) in a separate [step](https://github.com/thednainus/HIVepisimAnalysis/wiki/Deep-sequencing-analysis#step-7-estimate-phylogenetic-trees). 
 
 
 ## **Step 7: Estimate phylogenetic trees**
 
 Use script [7.Estimate_trees_reads_IQTREE.R](https://github.com/thednainus/HIVepisimAnalysis/blob/main/Analyses/deep_sequencing/7.Estimate_trees_reads_IQTREE_v2.R).
-In this step we used the program [IQ-TREE](https://iqtree.github.io/) to estimate a phylogenetic tree for each sequence alignment generated in [step 6](https://github.com/thednainus/HIVepisimAnalysis/wiki/Deep-sequencing-analysis#step-6).
+In this step we used the program [IQ-TREE](https://iqtree.github.io/) to estimate a phylogenetic tree for each sequence alignment generated in [step 6](https://github.com/thednainus/HIVepisimAnalysis/wiki/Deep-sequencing-analysis#step-6-run-phyloscanner-part-1).
 
 
 ## **Step 8: Run phyloscanner part 2**
